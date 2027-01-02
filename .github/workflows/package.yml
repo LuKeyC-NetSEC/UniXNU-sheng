@@ -324,10 +324,6 @@ jobs:
               raise SystemExit('No saved seed. Supply the ORIGINAL seed for an existing installation, or select init_data for a FIRST installation')
           PY
 
-      - name: patch Ath12kWifi 5GHz non-DFS scan priority
-        working-directory: device
-        run: python3 scripts/patch-wifi-5ghz-priority.py drivers/Ath12kWifi
-
       - name: package
         working-directory: device
         env:
